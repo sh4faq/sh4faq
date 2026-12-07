@@ -1,12 +1,12 @@
 # Hamzeh Emreish
 
-Cybersecurity student and full-stack developer based in New York. Currently finishing my CS degree at Lehman College while building security tools and working on web applications.
+Computer Science graduate (CUNY Lehman, May 2026) and full-stack developer based in New York. I build security tools and web applications.
 
 ## About Me
 
 I got into cybersecurity through CTFs and bug bounty hunting, which led me to build tools that automate the tedious parts of security testing. Most of my projects come from solving problems I ran into myself - whether that's automating Burp Suite scans or reverse engineering old game file formats for a modding project.
 
-When I'm not coding, I'm working as a Manager on Duty at Equinox and managing IT infrastructure for a local car wash business.
+When I'm not coding, I work at Equinox and run the technology at a family car wash.
 
 ## What I'm Working On
 
@@ -32,10 +32,10 @@ When I'm not coding, I'm working as a Manager on Duty at Equinox and managing IT
 
 ## Links
 
-- Portfolio: [hamzehemriesh.netlify.app](https://hamzehemriesh.netlify.app)
+- Portfolio: [hamzehemreish.netlify.app](https://hamzehemreish.netlify.app)
 - LinkedIn: [linkedin.com/in/hamzeh-emreish](https://linkedin.com/in/hamzeh-emreish)
 - Email: <hamzehemreish37@gmail.com>
 
 ---
 
-Looking for security internships and entry-level penetration testing roles. Open to connecting with other security researchers and developers.
+Open to connecting with other security researchers and developers.
