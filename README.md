@@ -4,15 +4,16 @@ Computer Science graduate (CUNY Lehman, May 2026) and full-stack developer based
 
 ## About Me
 
-I got into cybersecurity through CTFs and bug bounty hunting, which led me to build tools that automate the tedious parts of security testing. Most of my projects come from solving problems I ran into myself - whether that's automating Burp Suite scans or reverse engineering old game file formats for a modding project.
+I got into cybersecurity through CTFs and bug bounty hunting, which led me to build tools that automate the tedious parts of security testing. Most of my projects come from solving problems I ran into myself, like using Burp Suite from a script or working through old game file formats for a modding project.
 
 When I'm not coding, I work at Equinox and run the technology at a family car wash.
 
 ## What I'm Working On
 
-- **MCP-Kali-Server (Open Source Contribution)** - Contributed to [TriV3's pentesting framework](https://github.com/TriV3/MCP-Kali-Server) by adding 12+ recon tools (Subfinder, Nuclei, Httpx, Arjun, etc.), SSH session management with file transfer capabilities, and reverse shell support. [PR #5 merged](https://github.com/TriV3/MCP-Kali-Server/pull/5)
-- **Burp Suite Automation API** - Python extension that exposes Burp Suite functionality through REST endpoints for automated security testing.
-- **Security research** - Working through HackTheBox labs and participating in bug bounty programs.
+- **MCP-Kali-Server (open source contribution):** added 10 recon tools an AI agent can call (Subfinder, Nuclei, Httpx, Arjun and others) to [TriV3's pentesting framework](https://github.com/TriV3/MCP-Kali-Server), which took its security tools from 10 to 20, plus Claude Code support and setup guides. [PR #5 merged](https://github.com/TriV3/MCP-Kali-Server/pull/5)
+- **[Burp Suite Automation API](https://github.com/sh4faq/burp-suite-api):** Burp extension with a local REST API, so a script or an AI agent can read the proxy history, send requests to Repeater and Intruder, and manage scope.
+- **[Fruit Ninja, by hand](https://github.com/sh4faq/fruit-ninja-web):** browser game you play with your fingers over a webcam, with a 3D box that follows your head.
+- **Security research:** HackTheBox labs and bug bounty programs.
 
 ## Tech I Use
 
@@ -28,7 +29,8 @@ When I'm not coding, I work at Equinox and run the technology at a family car wa
 
 - CompTIA Security+ (SY0-701)
 - Google Cybersecurity Certificate
-- CodePath Intermediate Cybersecurity
+- CodePath Intermediate Cybersecurity, with Honors
+- Anthropic Cyber Verification Program, approved for dual-use security research
 
 ## Links
 
