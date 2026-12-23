@@ -1,3 +1,5 @@
+<a href="https://hamzehemreish.com"><img src="banner.jpg" alt="Hamzeh Emreish, security researcher and full-stack builder in New York, next to a tank built from small cubes" width="100%"></a>
+
 # Hamzeh Emreish
 
 Computer Science graduate (CUNY Lehman, May 2026) and full-stack developer based in New York. I build security tools and web applications.
@@ -12,6 +14,7 @@ When I'm not coding, I work at Equinox and run the technology at a family car wa
 
 - **MCP-Kali-Server (open source contribution):** added 10 recon tools an AI agent can call (Subfinder, Nuclei, Httpx, Arjun and others) to [TriV3's pentesting framework](https://github.com/TriV3/MCP-Kali-Server), which took its security tools from 10 to 20, plus Claude Code support and setup guides. [PR #5 merged](https://github.com/TriV3/MCP-Kali-Server/pull/5)
 - **[Burp Suite Automation API](https://github.com/sh4faq/burp-suite-api):** Burp extension with a local REST API, so a script or an AI agent can read the proxy history, send requests to Repeater and Intruder, and manage scope.
+- **[My own tanks in Red Alert 2](https://hamzehemreish.com/red-alert.html):** I worked through how a game from 2000 stores its tanks, then put my own tanks, aircraft and buildings into it. The tank in the picture above is one of them.
 - **[Fruit Ninja, by hand](https://github.com/sh4faq/fruit-ninja-web):** browser game you play with your fingers over a webcam, with a 3D box that follows your head.
 - **Security research:** HackTheBox labs and bug bounty programs.
 
@@ -34,7 +37,7 @@ When I'm not coding, I work at Equinox and run the technology at a family car wa
 
 ## Links
 
-- Portfolio: [hamzehemreish.netlify.app](https://hamzehemreish.netlify.app)
+- Portfolio: [hamzehemreish.com](https://hamzehemreish.com)
 - LinkedIn: [linkedin.com/in/hamzeh-emreish](https://linkedin.com/in/hamzeh-emreish)
 - Email: <hamzehemreish37@gmail.com>
 
